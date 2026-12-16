@@ -1,4 +1,4 @@
-FROM --platform=$BUILDPLATFORM golang:1.26 AS build
+FROM --platform=$BUILDPLATFORM golang:1.27 AS build
 ARG TARGETOS TARGETARCH
 # Fetch the toolchain go.mod asks for if it's newer than this image, so module
 # bumps that raise the minimum Go version don't break the build.
